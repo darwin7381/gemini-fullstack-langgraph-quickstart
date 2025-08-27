@@ -4,6 +4,10 @@ This project demonstrates a fullstack application using a React frontend and a L
 
 <img src="./app.png" title="Gemini Fullstack LangGraph" alt="Gemini Fullstack LangGraph" width="90%">
 
+## 中文深度解析
+
+想以中文、由淺入深理解本專案的 LangGraph 架構與搜尋設計，請參考：[docs/langgraph-deep-dive-zh.md](docs/langgraph-deep-dive-zh.md)
+
 ## Features
 
 - 💬 Fullstack application with a React frontend and LangGraph backend.
